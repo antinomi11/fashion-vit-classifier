@@ -5,7 +5,7 @@ from PIL import Image
 from transformers import AutoImageProcessor, AutoModelForImageClassification
 
 BASE_DIR = Path(__file__).resolve().parent
-MODEL_DIR = BASE_DIR / "artifacts" / "model"
+MODEL_DIR = BASE_DIR
 
 st.set_page_config(
     page_title="Fashion AI | 服装图像分类",
